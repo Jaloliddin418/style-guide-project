@@ -1,0 +1,56 @@
+site_name: Стайлгайд документации «Умный попутчик»
+site_description: Правила написания и оформления документации проекта «Умный попутчик»
+site_author: Розметов Джалолиддин
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Темная тема
+    - scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+
+nav:
+  - О стайлгайде: index.md
+  - Правила:
+      - Стиль и тон: rules/tone.md
+      - Орфография и пунктуация: rules/spelling.md
+      - Оформление текста: rules/formatting.md
+      - Правила Markdown: rules/markdown.md
+      - Интерфейс и ошибки: rules/ui-texts.md
+  - Шаблоны:
+      - README модуля: doc-templates/readme.md
+      - Описание метода API: doc-templates/api-method.md
+      - Инструкция (how-to): doc-templates/how-to.md
+      - Release notes: doc-templates/release-notes.md
+  - Глоссарий: glossary.md
+  - Примеры:
+      - README Android-приложения: examples/android-readme.md
+      - Метод API построения маршрута: examples/api-route.md
