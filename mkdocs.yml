@@ -45,6 +45,7 @@ nav:
       - Оформление текста: rules/formatting.md
       - Правила Markdown: rules/markdown.md
       - Интерфейс и ошибки: rules/ui-texts.md
+      - Доступность текста: rules/accessibility.md
   - Шаблоны:
       - README модуля: doc-templates/readme.md
       - Описание метода API: doc-templates/api-method.md
